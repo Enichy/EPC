@@ -1,0 +1,75 @@
+{
+  "sections": [
+    {
+      "name": "Couleurs principales (L'assise)",
+      "colors": [
+        {
+          "value": "#2C251F",
+          "name": "Ombre de Racine",
+          "description": "Brun cendré anthracite remplaçant le noir. Chaleur du bois sombre, idéal pour manteau épais."
+        },
+        {
+          "value": "#D8CDB8",
+          "name": "Brume d'Altitude",
+          "description": "Lumière poussiéreuse remplaçant l'ivoire. Soleil couchant sur pierre, parfait pour chemise lin."
+        },
+        {
+          "value": "#3B444B",
+          "name": "Nuée d'Acier",
+          "description": "Gris-bleu lourd et plombé aux nuances d'orage. Idéal pour manteau en drap de laine."
+        },
+        {
+          "value": "#4A4036",
+          "name": "Tourbe Détrempée",
+          "description": "Brun-kaki terreux de champ de bataille. Cuir mouillé, bottes, survie et réalisme."
+        }
+      ]
+    },
+    {
+      "name": "Couleurs secondaires (La splendeur)",
+      "colors": [
+        {
+          "value": "#7A3E26",
+          "name": "Ciel Fuyant",
+          "description": "Terracotta riche, orange brûlé très sombre. Soleil mourant à l'horizon, capte lumière en velours."
+        },
+        {
+          "value": "#5A1F24",
+          "name": "Carmin de Front",
+          "description": "Rouge profond oxydé, essence du courage. En doublure ou gilet effiloché, histoire poignante."
+        },
+        {
+          "value": "#203A36",
+          "name": "Étendard Oublié",
+          "description": "Vert sapin très sombre de l'ancien royaume. Vieux drapeau velours déchiré par le vent."
+        },
+        {
+          "value": "#5C4A5A",
+          "name": "Aube Cendrée",
+          "description": "Prune/mauve mêlé de gris, apaisement après violence. Rare et noble pour cravate ou broderies."
+        }
+      ]
+    },
+    {
+      "name": "Couleurs d'accent (Les parures)",
+      "colors": [
+        {
+          "value": "#C59A5C",
+          "name": "Or Zénithal",
+          "description": "Or très chaud, presque rosé. Majestueux comme boussole marine ou boutons d'officier."
+        },
+        {
+          "value": "#2B2E33",
+          "name": "Fer Trempé",
+          "description": "Métal noirci par fumée canon, poli par pluie. Mat, sombre, brutal pour boucles et rivets."
+        },
+        {
+          "value": "#736343",
+          "name": "Bronze de Clairon",
+          "description": "Bronze verdâtre et sourd, cloche d'espoir. Idéal pour chaînes montre ou médailles ternies."
+        }
+      ]
+    }
+  ],
+  "copyright": "Copyright (c) 2026 Enichy. All rights reserved."
+}
